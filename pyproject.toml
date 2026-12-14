@@ -1,0 +1,23 @@
+[project]
+name = "c-graph-rag"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "groq>=1.7.0",
+    "httpx>=0.28.1",
+    "numpy>=2.5.4",
+    "ortools>=9.15.6755",
+    "python-dotenv>=1.2.4",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.2.0",
+    "tiktoken>=0.14.0",
+    "torch>=2.14.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]

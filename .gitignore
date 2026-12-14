@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.swp
+
+# run files, collected by c-graph-rag-eval
+/data/output/
+
+# earlier results, moved aside (local and VM)
+/.archive/
+
+# scores and chains kept by the retrieval
+/data/cache/
+
+# tests (local only)
+/tests/
+
+# experiments, checks and design notes (local only)
+/cgrag/experiments/*
+!/cgrag/experiments/__init__.py
+!/cgrag/experiments/relation_llm_check.py
+/docs/
+
+# remote harness and credentials (local only)
+/.remote/
+
+# local notes, never committed
+/cwq-process-input-todo.md
